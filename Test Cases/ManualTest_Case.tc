@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>ManualTest_Case</name>
+   <tag></tag>
+   <comment></comment>
+   <origin>WEB_RECORDER</origin>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>25c969ca-32ef-4f7b-8412-72db07812202</testCaseGuid>
+   <testDataLinks>
+      <combinationType>ONE</combinationType>
+      <id>36047638-a14e-4de6-b35c-4bc6b2f37ec2</id>
+      <iterationEntity>
+         <iterationType>ALL</iterationType>
+         <value></value>
+      </iterationEntity>
+      <testDataId>Data Files/ExcelDataSet</testDataId>
+   </testDataLinks>
+   <variableLinks>
+      <testDataLinkId>36047638-a14e-4de6-b35c-4bc6b2f37ec2</testDataLinkId>
+      <type>DATA_COLUMN</type>
+      <value>username</value>
+      <variableId>2dce966a-9946-4bcb-8e3c-34c63f0be053</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId>36047638-a14e-4de6-b35c-4bc6b2f37ec2</testDataLinkId>
+      <type>DATA_COLUMN</type>
+      <value>password</value>
+      <variableId>0f6fd7c9-01a3-4214-b103-57daf67f0511</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>''</defaultValue>
+      <description></description>
+      <id>2dce966a-9946-4bcb-8e3c-34c63f0be053</id>
+      <masked>false</masked>
+      <name>username</name>
+   </variable>
+   <variable>
+      <defaultValue>''</defaultValue>
+      <description></description>
+      <id>0f6fd7c9-01a3-4214-b103-57daf67f0511</id>
+      <masked>false</masked>
+      <name>password</name>
+   </variable>
+</TestCaseEntity>
